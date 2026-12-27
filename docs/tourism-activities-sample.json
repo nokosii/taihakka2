@@ -1,0 +1,111 @@
+{
+  "Infos": {
+    "Declaration": {
+      "Orgname": "380300000H",
+      "SiteName": "桃園觀光導覽網",
+      "Total": "7",
+      "Official-WebSite": "https://travel.tycg.gov.tw",
+      "Updated": "2026/12/27 13:58:42"
+    },
+    "Info": [
+      {
+        "Id": "792",
+        "Website": "https://topic.udn.com/event/taoyuan_100bowlsaward",
+        "Name": "桃園100碗",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/101833/original",
+          "Subject": "640-360_0",
+          "Ext": ".jpg"
+        },
+        "Posted": "2023/12/25 11:38:17",
+        "Modified": "2023/12/25 11:36:20"
+      },
+      {
+        "Id": "744",
+        "Website": "https://exploretaoyuan.com/",
+        "Name": "探索北橫",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/100268/original",
+          "Subject": "07_北橫_FB-Banner_640x360",
+          "Ext": ".jpg"
+        },
+        "Posted": "2023/07/26 09:13:38",
+        "Modified": "2025/07/25 17:50:32"
+      },
+      {
+        "Id": "425",
+        "Website": "https://travel.tycg.gov.tw/zh-tw/event/news/3383",
+        "Name": "大溪外語導覽服務上線",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/70132/original",
+          "Subject": "大溪導覽橫幅(觀光導覽網)",
+          "Ext": ".jpg"
+        },
+        "Posted": "2020/10/26 15:29:47",
+        "Modified": "2021/02/12 17:36:08"
+      },
+      {
+        "Id": "985",
+        "Website": "https://travel.tycg.gov.tw/zh-tw/event/calendardetail/6685",
+        "Name": "2027桃園跨年晚會",
+        "Start": "2026/12/07 00:00:00",
+        "End": "2027/01/01 23:59:59",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/117946/original",
+          "Subject": "觀光導覽網_熱推與新訊(640x360)",
+          "Ext": ".jpg"
+        },
+        "Posted": "2026/12/07 11:04:44",
+        "Modified": "2026/12/07 11:05:28"
+      },
+      {
+        "Id": "976",
+        "Website": "https://taoyuanpearlcoast.tw/",
+        "Name": "璀璨珍珠 點亮桃園",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/115468/original",
+          "Subject": "網站入口banner-640x360_0",
+          "Ext": ".jpg"
+        },
+        "Posted": "2026/06/17 10:34:56",
+        "Modified": "2026/06/17 10:34:46"
+      },
+      {
+        "Id": "931",
+        "Website": "https://taoyuan-parkgo.tw",
+        "Name": "樂桃園P@rk Go/來去園宇宙",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/111601/original",
+          "Subject": "桃園ParkParkGoV2",
+          "Ext": ".png"
+        },
+        "Posted": "2025/08/07 12:00:00",
+        "Modified": "2025/08/06 18:36:09"
+      },
+      {
+        "Id": "760",
+        "Website": "https://travel.tycg.gov.tw/zh-tw/travel/tourlist?category=884",
+        "Name": "青春山海線",
+        "Start": "",
+        "End": "",
+        "Image": {
+          "Src": "https://travel.tycg.gov.tw/image/88999/original",
+          "Subject": "首頁banner製作0906-1",
+          "Ext": ".png"
+        },
+        "Posted": "2023/09/11 13:57:49",
+        "Modified": "2023/09/11 13:57:55"
+      }
+    ]
+  }
+}

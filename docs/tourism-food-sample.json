@@ -1,0 +1,1100 @@
+{
+  "Infos": {
+    "Declaration": {
+      "Orgname": "380300000H",
+      "SiteName": "桃園觀光導覽網",
+      "Total": "557",
+      "Official-WebSite": "https://travel.tycg.gov.tw",
+      "Updated": "2026/12/27 13:59:32"
+    },
+    "Info": [
+      {
+        "Id": "1582",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/1582",
+        "Classes": {
+          "Class": "特色餐廳"
+        },
+        "Name": "",
+        "Description": "位於桃園虎頭山脈內，佔地3公頃，四面環山的山谷地形，虎頭山湧出的純淨小溪貫穿其間，開發前是一片荒煙蔓草、斷垣殘壁，但生機盎然。2003年蕃薯藤入駐開發，以不破壞原地貌為原則，保有大面積的梯田風貌，除依季節以有機自然農法輪種各類蔬菜外，還大量種植台灣原生種芭蕉、香草等植物。農場內並種植有上千棵台灣櫻花及落羽松、睡蓮和多種蜜源植物，吸引滿園蝴蝶飛舞，使得春天農場既有生產功能可供應自然味美的蔬果香草外，優美的景觀還兼具賞玩功能。(資料來源：店家官網)",
+        "Zipcode": "333",
+        "District": "龜山區",
+        "Address": "長壽路272號",
+        "East-Longitude": "121.33718",
+        "North-Latitude": "24.99869",
+        "Phones": {
+          "Phone": "886-3-3502953"
+        },
+        "Faxes": {
+          "Fax": "886-3-3502854"
+        },
+        "Emails": {
+          "Email": "service@tinakitchen.com.tw"
+        },
+        "Open-Time": "星期日: 09:00 - 20:00星期一: 09:00 - 17:00星期二: 09:00 - 17:00星期三: 09:00 - 17:00星期四: 09:00 - 17:00星期五: 09:00 - 17:00星期六: 09:00 - 20:00",
+        "Charge": "◎來店用餐請務必提前電話預約 ◎無信用卡服務 ◎可刷國民旅遊卡◎可攜帶寵物(需自備寵物袋)◎凡消費一份餐飲，即可免費遊園 ◎附設停車場◎春天四季花園◎春天香草餐廳◎春天鄉村舖子◎春天花園烤肉◎春天戀人咖啡◎春天花園會議◎春天寵物餐廳◎春天鋼琴演奏烤肉區營業時間：平日12:00~20:00假日11:00~20:00",
+        "Booking": "",
+        "Parking": "",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位",
+            "信用卡",
+            "國民旅遊卡",
+            "可攜寵物"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8922/640x480",
+              "Subject": "春天農場LOGO",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8943/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9636/640x480",
+              "Subject": "春天",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9637/640x480",
+              "Subject": "春天",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9638/640x480",
+              "Subject": "農場一景",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": [
+            {
+              "Src": "http://www.organicyam.com.tw/",
+              "Subject": "官方網站"
+            },
+            {
+              "Src": "http://organicyam.blogspot.tw/",
+              "Subject": "部落格"
+            },
+            {
+              "Src": "https://www.facebook.com/%E8%95%83%E8%96%AF%E8%97%A4%E5%AE%B6%E6%97%8F%E7%B2%89%E7%B5%B2%E5%9C%98-724674787621316/?fref=ts",
+              "Subject": "FB粉絲團"
+            }
+          ]
+        },
+        "Posted": "2015/03/26 10:31:13",
+        "Modified": "2026/06/05 16:11:05"
+      },
+      {
+        "Id": "3010",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/3010",
+        "Classes": {
+          "Class": [
+            "百貨商場",
+            "體驗"
+          ]
+        },
+        "Name": "",
+        "Description": "桃園新光影城座落於桃園國泰置地廣場，全影城12座影廳皆採用RGB 4K數位放映機。自助化購票：購票、取票、入場皆可採無人設備入場。歡迎下載新光影城APP。自助式販賣部：想吃什麼拿什麼，自己做主。爆米花、碳酸飲料無限refill續杯。引進全台第一座Dolby Cinema。桃園首家LUXE旗艦影廳，身歷其境的3D視覺效果搭配Dolby Atmos音效。自創品牌「B.O.X.」影廳：ACG動漫劇場全年播放動漫電影；全球第一座OSIM天王廳和Sealy席伊麗廳，讓您觀賞電影同時享受按摩椅服務和五星級床組、餐點提供和限量商品。(資料來源:新光影城)",
+        "Zipcode": "320",
+        "District": "中壢區",
+        "Address": "春德路107號3樓",
+        "East-Longitude": "121.2136",
+        "North-Latitude": "25.01691",
+        "Phones": {
+          "Phone": "886-3- 2873808"
+        },
+        "Faxes": {
+          "Fax": "886-3-2873411"
+        },
+        "Emails": null,
+        "Open-Time": "￭週一至週五 11:00 ~ 21:00￭週六至週日/例假日 11:00 ~ 22:00",
+        "Charge": "• 票價以官網和影城現場公告為主",
+        "Booking": "• 凡電影片長超過150分鐘(含150分鐘)加$20，爾後每30分鐘片長級距，另加$10。(請詳閱官網Q&A說明)• 身障陪同者1人同享愛心/敬老票價• 以上票價以官網和影城現場公告為主",
+        "Parking": "停車優惠汽車停車場  60元/小時機車停車場  10元/次，超過深夜12點重新計算累積次數。---------------------------------一張有價票根抵一個小時，電影院單日最高折抵上限兩小時。消費發票每$500抵0.5小時，商場(1.2樓)單日最高折抵上限兩小時。商場消費可累積當日所有商場專櫃發票及影城販賣部發票。(7-11不參與累積)(實際優惠以官網公告為主)",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位",
+            "信用卡"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65713/640x480",
+              "Subject": "桃園新光影城5樓Osim天王廳",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65714/640x480",
+              "Subject": "照片5.桃園新光影城5樓Dolby杜比廳入口",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65715/640x480",
+              "Subject": "桃園新光影城5樓Sealy席伊麗廳",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65716/640x480",
+              "Subject": "桃園新光影城2樓商場",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65717/640x480",
+              "Subject": "桃園新光影城3樓售票大廳",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": [
+            {
+              "Src": "https://www.skcinemas.com/mall",
+              "Subject": "官方網站"
+            },
+            {
+              "Src": "https://www.facebook.com/skckino/",
+              "Subject": "FB粉絲團"
+            }
+          ]
+        },
+        "Posted": "2020/09/09 11:52:26",
+        "Modified": "2026/09/29 16:36:04"
+      },
+      {
+        "Id": "1485",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/1485",
+        "Classes": {
+          "Class": "特色餐廳"
+        },
+        "Name": "",
+        "Description": "座落於市中心交通要道延平路二段上承襲英倫愛丁堡、華麗細緻的風格「Amour阿沐」寬敞典雅的場地要為每一個人打造獨具風格的宴席與親友們共同見證珍貴的美好時光擁有法國藍帶資格胡志苗主廚帶領廚師團隊與熱情專業的婚禮策劃師精緻饗宴 要挑戰你的味蕾美好婚禮 等待你來完成。Amour阿沐將您夢想中的婚禮在這裡一一實現。(圖文資料來源: 店家官網、臉書專頁)",
+        "Zipcode": "324",
+        "District": "平鎮區",
+        "Address": "延平路二段371號",
+        "East-Longitude": "121.20734",
+        "North-Latitude": "24.94324",
+        "Phones": {
+          "Phone": "886-3-4951375"
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "11:00-14:00，17:00-21:00，週一、二公休",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "600-800個停車位",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位",
+            "桃園市民卡優惠"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/12859/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/12860/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63813/640x480",
+              "Subject": "43595942_516266918784230_2703542219020697600_n",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63814/640x480",
+              "Subject": "81438143_780244499053136_2047289302299181056_n",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63815/640x480",
+              "Subject": "43652897_516267772117478_396269118841421824_n",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63816/640x480",
+              "Subject": "43603054_516267775450811_444715572551221248_n",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63822/640x480",
+              "Subject": "2020-5-21 上午 11-10-26",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63823/640x480",
+              "Subject": "2020-5-21 上午 11-11-41",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63824/640x480",
+              "Subject": "宴會館-Adele-愛黛兒",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63825/640x480",
+              "Subject": "2020-5-21 上午 11-06-46",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63826/640x480",
+              "Subject": "2020-5-21 上午 11-08-22",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63827/640x480",
+              "Subject": "2020-5-21 上午 11-18-50",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/63828/640x480",
+              "Subject": "2020-5-21 上午 11-20-14",
+              "Ext": ".png"
+            }
+          ]
+        },
+        "Links": {
+          "Link": [
+            {
+              "Src": "https://amour371.com.tw/",
+              "Subject": "官方網站"
+            },
+            {
+              "Src": "https://www.facebook.com/Amour%E9%98%BF%E6%B2%90%E5%8E%9F%E8%8C%82%E5%9C%92%E5%92%8C%E6%BC%A2%E7%BE%8E%E9%A3%9F%E9%A4%A8-516232788787643/",
+              "Subject": "FB粉絲團"
+            }
+          ]
+        },
+        "Posted": "2015/02/05 13:46:55",
+        "Modified": "2026/06/05 15:27:59"
+      },
+      {
+        "Id": "1523",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/1523",
+        "Classes": {
+          "Class": "溫泉"
+        },
+        "Name": "",
+        "Description": "體驗 大地的悸動       聆聽 河川的聲音感覺 森林的呼吸       邀您一同到山巔水湄 尋悠訪心純淨健康的黃金湯泉本溫泉經中國石油評估及檢測:&ldquo;石門山溫泉擁有豐沛水量，泉質含豐富碳酸氫根(HCO3)、重要電解質之鈉(Na)、鉀(K)、等礦物質。&rdquo;&ldquo;碳酸氫鈉泉原湯&rdquo;  是世界上優質溫泉，有美人湯之稱，可促進新陳代謝、養顏美容。 露天風呂石門山溫泉會館中隱密又有景觀的日式庭園露天湯池，讓人彷彿置身於日本箱根。露天湯池包含高溫池、中溫池、冷水池與SPA區等共五池。場地寬敞，無論是獨樂、親子之樂、眾樂，泡湯之樂皆在其中。 獨立湯屋石門山溫泉會館設有七間獨立主題湯屋「玉巒」、「深情」、「遠影」、「楓飛」、「羅香」、「帝彩」、「賦竹」，每間均有不同風格特色，復古、巴里島、日式簡約、日式禪風等，浴池則是使用檜木、花崗石、大理石等不同材質營造不同的泡湯享受。 本會館於2010年11月10日榮獲桃園縣政府頒發溫泉標章。此溫泉標章係由該主管單位針對本會館溫泉的泉質、衛生、公共安全、設施維護&hellip;等逐項審核，確定符合規範始頒發「溫泉標章」，該標章是安全的指標也是對消費者的保障。本會館於2017年08月01日榮獲桃園市政府頒發金牌水質認證標章。確認水質衛生安全。",
+        "Zipcode": "325",
+        "District": "龍潭區",
+        "Address": "民有一街313號",
+        "East-Longitude": "121.2404443",
+        "North-Latitude": "24.8205845",
+        "Phones": {
+          "Phone": "886-3-4115931"
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "平日:10:00~21:30　假日:9:00~21:30",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "網路",
+            "停車位",
+            "信用卡",
+            "國民旅遊卡",
+            "解說簡報"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8471/640x480",
+              "Subject": "會館外觀",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8472/640x480",
+              "Subject": "露天風呂(大眾湯)",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8474/640x480",
+              "Subject": "頂級湯屋",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/34265/640x480",
+              "Subject": "露天風呂(大眾池)",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/34304/640x480",
+              "Subject": "主題湯屋",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/34305/640x480",
+              "Subject": "櫻花季",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": {
+            "Src": "https://zh-tw.facebook.com/%E7%9F%B3%E9%96%80%E5%B1%B1%E6%BA%AB%E6%B3%89%E6%9C%83%E9%A4%A8-108016605945148/",
+            "Subject": "FB粉絲團"
+          }
+        },
+        "Posted": "2015/02/25 11:15:06",
+        "Modified": "2026/11/23 16:14:50"
+      },
+      {
+        "Id": "222",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/222",
+        "Classes": {
+          "Class": "夜市"
+        },
+        "Name": "",
+        "Description": "中壢新明觀光夜市，為民國七十九年由中壢區公所將市內主要道路之攤販，集中於中壢區新明路及中央西路段，每到晚間，白天車水馬龍的新明路段，搖身一變為攤販聚集的大本營，全長約700 公尺的夜市， 吸引大批人潮湧入，萬人空巷的情景，可謂壯觀。",
+        "Zipcode": "320",
+        "District": "中壢區",
+        "Address": "新民國小(桃園市中壢區中央西路2段97號)旁",
+        "East-Longitude": "121.21522",
+        "North-Latitude": "24.96086",
+        "Phones": null,
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "全年，18：00以後",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "路邊停車",
+        "Facilities": null,
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/64811/640x480",
+              "Subject": "22_中壢觀光夜市7_調整大小#001",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/64812/640x480",
+              "Subject": "22_中壢觀光夜市6_調整大小#001",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/64813/640x480",
+              "Subject": "22_中壢觀光夜市3_調整大小#001",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/64814/640x480",
+              "Subject": "22_中壢觀光夜市4_調整大小#001",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": [
+            {
+              "Src": "https://www.jlyes.com.tw/index.php",
+              "Subject": "官方網站"
+            },
+            {
+              "Src": "https://www.facebook.com/chunglinightmarket",
+              "Subject": "FB粉絲團"
+            }
+          ]
+        },
+        "Posted": "2008/10/20 17:09:07",
+        "Modified": "2026/06/04 11:40:08"
+      },
+      {
+        "Id": "3006",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/3006",
+        "Classes": {
+          "Class": "特色餐廳"
+        },
+        "Name": "",
+        "Description": "提供長狀壺式的啤酒機，讓客人可以依照自己的喜好為自己倒酒，正麥位於桃園捷運A19站旁邊！鄰近桃園國際棒球場！我們的位置得天獨厚，位於桃園捷運A19站旁以外，正對面就是桃園國際棒球場，每當有棒球賽事時，這裏總是大爆滿！有些買不到決賽門票的球迷，會選擇相約「正麥」一起吃點合菜，喝喝啤酒度過這難得的賽事時光！正麥嚴選品質良好的食材，為客人提供了各式類型餐點！舉凡燒烤、清蒸、涼拌、主食、炸物、飲品、酒類...應有盡有！推薦餐點：德國豬腳 海鮮鍋塔香蛤蠣店內牆上皆有播放各類型的運動比賽！歡迎來店享受體育以及餐點的絕佳組合！※禁止酒駕。未滿十八歲禁止飲酒。",
+        "Zipcode": "320",
+        "District": "中壢區",
+        "Address": "領航南路一段1號",
+        "East-Longitude": "121.20338",
+        "North-Latitude": "25.00105",
+        "Phones": {
+          "Phone": "886-3-4271166"
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "每天：11:00–14:30           17:00–22:00",
+        "Charge": "單點式合菜舉凡燒烤、主菜、涼拌、飲料、啤酒、青菜、炸物皆有！每天晚上22:00-02:00提供義式餐點.調酒.純飲",
+        "Booking": "為避免等候，假日來店時可提前預約",
+        "Parking": "附有免費停車場",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65397/640x480",
+              "Subject": "正麥德國啤酒主題餐廳外觀",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65398/640x480",
+              "Subject": "長狀壺式啤酒機",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65564/640x480",
+              "Subject": "菜單",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65565/640x480",
+              "Subject": "排餐",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65566/640x480",
+              "Subject": "啤酒海鮮鍋",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65568/640x480",
+              "Subject": "薑絲蛤蠣湯",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65569/640x480",
+              "Subject": "店內用餐客人多",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65578/640x480",
+              "Subject": "運動餐酒館",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65579/640x480",
+              "Subject": "德式啤酒",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65626/640x480",
+              "Subject": "手工鮮釀啤酒",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/65627/640x480",
+              "Subject": "店內設有長壺式啤酒機",
+              "Ext": ".jpeg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/66381/640x480",
+              "Subject": "雙人套餐活動內容",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/66382/640x480",
+              "Subject": "雙人套餐五菜一湯！",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/66383/640x480",
+              "Subject": "雙人套餐980",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/68655/640x480",
+              "Subject": "宵夜場-麥Bar",
+              "Ext": ".png"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/68656/640x480",
+              "Subject": "美味佳餚",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/103897/640x480",
+              "Subject": "網頁警語white-1",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": {
+            "Src": "https://www.facebook.com/XIANBIER/",
+            "Subject": "FB粉絲團"
+          }
+        },
+        "Posted": "2020/08/27 03:44:55",
+        "Modified": "2026/06/10 11:16:08"
+      },
+      {
+        "Id": "404",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/404",
+        "Classes": {
+          "Class": [
+            "石門活魚",
+            "特色餐廳"
+          ]
+        },
+        "Name": "",
+        "Description": "草魚、烏溜一斤150元，料理費一道80元",
+        "Zipcode": "325",
+        "District": "龍潭區",
+        "Address": "中正路三坑段776號",
+        "East-Longitude": "121.2434329",
+        "North-Latitude": "24.8311943",
+        "Phones": {
+          "Phone": [
+            "886-3-4711783",
+            "886-3-4711266"
+          ]
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "10:30~20:30",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "停車位約20格",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "網路",
+            "停車位"
+          ]
+        },
+        "Images": {
+          "Image": {
+            "Src": "https://travel.tycg.gov.tw/image/276/640x480",
+            "Subject": "主打餐點",
+            "Ext": ".jpg"
+          }
+        },
+        "Links": null,
+        "Posted": "2008/10/22 17:41:00",
+        "Modified": "2026/06/04 15:25:31"
+      },
+      {
+        "Id": "1483",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/1483",
+        "Classes": {
+          "Class": [
+            "客家料理",
+            "特色餐廳"
+          ]
+        },
+        "Name": "",
+        "Description": "推薦菜色：客家煮米苔目、客家鄉村鵝肉大楊梅鵝莊１９８７年創立於楊梅鎮，因特殊的鵝肉處理方式及醬料受到大眾的認同，以獨門手法推出的招牌鵝肉、客家燜筍等客家名菜，打出響亮名號！道地的客家風味也獲得客家委員會肯定，曾多次獲邀參加台灣美食展！1995年在龍潭大池畔成立龍潭分店，是一間挑高精緻的客家餐廳。是遊客到龍潭遊憩不能錯過的傳統道地、融合多元化客家料理的餐廳。龍潭店的外觀是三層樓高，但內部只分成兩樓，所以每個樓層的挑高都很高，讓客人沒有任何壓力，尤其就在龍潭大池邊有如台灣的小西湖，是一處優質的用餐環境。餐廳內非常明亮，內部裝飾也很素雅。大楊梅鵝莊有三寶，歷久不衰，幾乎成為每位到大楊梅鵝莊必點的料理，點菜率最高，那就是招牌鵝肉、米苔目及客家燜筍。傳心傳藝傳真情大楊梅鵝莊的招牌土鵝肉被視為鎮店之寶，精選飼選90至100天的成熟鵝，以獨特方式烹煮，肉質鮮嫩多汁，搭配特製客家桔醬，全鵝均可食用。而利用米製作而成的客家米苔目，可說是客家庄家戶常品嚐的主食，將滑Ｑ米苔目加上蝦皮、蔥花、絞肉爆香、芹菜等，配上每日熬煮的醇厚鵝高湯，讓這道料理更令人驚喜。而精釀苦瓜封、桂筍東坡封等，也是客人最愛之一。客家菜按好食，歡迎來這聊大楊梅鵝莊，融入桃園在地食材，推出低碳餐點、標示卡路里、減低碳排放等，並發揚客家道地懷舊的客家風味，同時持續研發創意佳餚，提供多元特色料理，饗宴更多顧客。資料來源來自：桃園市政府客家事務局出版之好客之都Ⅲ",
+        "Zipcode": "325",
+        "District": "龍潭區",
+        "Address": "上林里神龍路96巷2號",
+        "East-Longitude": "121.21191",
+        "North-Latitude": "24.86235",
+        "Phones": {
+          "Phone": [
+            "886-3-4806330",
+            "886-3-4806332"
+          ]
+        },
+        "Faxes": {
+          "Fax": "886-3-4994459"
+        },
+        "Emails": null,
+        "Open-Time": "平日：11:00-14:00；17:00-21:00 假日：11:00-14:00；17:00-21:00全年無休",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "備有停車場",
+        "Facilities": {
+          "Facility": "餐飲"
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9360/640x480",
+              "Subject": "客家煮米苔目",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9361/640x480",
+              "Subject": "店家外觀",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9362/640x480",
+              "Subject": "特色餐點",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9363/640x480",
+              "Subject": "主打餐點",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9368/640x480",
+              "Subject": "老闆",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9374/640x480",
+              "Subject": "用餐環境",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9375/640x480",
+              "Subject": "店內全景",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19417/640x480",
+              "Subject": "來店必吃",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19418/640x480",
+              "Subject": "來客推薦",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19419/640x480",
+              "Subject": "主廚推薦",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19420/640x480",
+              "Subject": "推薦餐點",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19421/640x480",
+              "Subject": "蔥油淋鵝腸",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19422/640x480",
+              "Subject": "招牌菜",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19423/640x480",
+              "Subject": "特色美食",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19424/640x480",
+              "Subject": "鎮店之寶 招牌鵝肉",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19425/640x480",
+              "Subject": "道地客家風味",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19426/640x480",
+              "Subject": "來客推薦",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19427/640x480",
+              "Subject": "三杯嫩豆腐",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19428/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19429/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/19430/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": null,
+        "Posted": "2015/02/05 13:42:52",
+        "Modified": "2026/06/05 15:24:54"
+      },
+      {
+        "Id": "220",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/220",
+        "Classes": {
+          "Class": "商圈"
+        },
+        "Name": "",
+        "Description": "推薦菜色：油飯、花生包、紅豆包、豬肉包、芋頭包皮薄餡超多，種類也多，如蘿蔔絲、竹筍、酸菜跟高麗菜乾等，米製外皮口感Q軟，另有美味的草粄、客家肉粽。",
+        "Zipcode": "320",
+        "District": "中壢區",
+        "Address": "中正路268號",
+        "East-Longitude": "121.21918",
+        "North-Latitude": "24.95514",
+        "Phones": {
+          "Phone": "886-3-4225226"
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "24hr營業(過年期間休)",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "路邊停車",
+        "Facilities": {
+          "Facility": "餐飲"
+        },
+        "Images": {
+          "Image": {
+            "Src": "https://travel.tycg.gov.tw/image/6781/640x480",
+            "Subject": "主打餐點",
+            "Ext": ".jpg"
+          }
+        },
+        "Links": null,
+        "Posted": "2014/12/27 10:22:25",
+        "Modified": "2026/06/05 15:20:22"
+      },
+      {
+        "Id": "636",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/636",
+        "Classes": {
+          "Class": "金牌好禮"
+        },
+        "Name": "",
+        "Description": "第四屆桃園十大伴手禮-食尚好米禮盒第五屆桃園十大伴手禮-樂禾趣禮盒",
+        "Zipcode": "327",
+        "District": "新屋區",
+        "Address": "中華路242號",
+        "East-Longitude": "121.1076",
+        "North-Latitude": "24.9723",
+        "Phones": {
+          "Phone": "886-3-4772124"
+        },
+        "Faxes": null,
+        "Emails": null,
+        "Open-Time": "08:00–20:00",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "",
+        "Facilities": null,
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/378/640x480",
+              "Subject": "食尚好米禮盒",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/379/640x480",
+              "Subject": "樂禾趣禮盒",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/380/640x480",
+              "Subject": "熱門伴手禮",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/13935/640x480",
+              "Subject": "農會超市外觀",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/13936/640x480",
+              "Subject": "新屋區農會外觀",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": {
+            "Src": "http://www.hsinwu.com.tw/",
+            "Subject": "官方網站"
+          }
+        },
+        "Posted": "2013/11/13 09:52:32",
+        "Modified": "2026/10/14 10:38:07"
+      },
+      {
+        "Id": "1490",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/1490",
+        "Classes": {
+          "Class": [
+            "客家料理",
+            "特色餐廳"
+          ]
+        },
+        "Name": "",
+        "Description": "105年度桃園市客家美食認證優質餐廳推薦菜色：福菜肉片湯、油悶筍、油雞成立於2000年元旦的善園，是許多人心中最愛的客家料理，客人包含諸多明星、老饕、政商人士，對善園推出的傳統客家美食讚不絕口，同時也廣獲各界媒體肯定。對客家傳統料理相當熱愛的老闆娘，在退休後與朋友們一同創立善園。善園最重視食材，要求最高品質，洗菜要洗到最乾淨，避免農藥殘留，像山蘇的葉片每一片都得擦。其次重視衛生，爐台設備、店面每日清理，固定每週進行大掃除。嚴格的自我要求，讓善園平安渡過SARS、禽流感以及金融風暴等考驗，穩健成長。色香味百分百聊起善園的人氣美食，老闆娘神彩飛揚地分享數道正字料理，從嚴選在地芋頭搭配特製醬料，再經長時間悶煮的芋頭苗，口感綿密；而俗稱鹹酸甜，道地的客家鳳梨燴木耳，調味適中，口味清爽；選用澳洲牛肉，搭配自家特製醬料，不惜成本，慢火熬煮紅燒湯頭的極品牛肉湯，半筋半肉的Q彈純香，都讓客人們回味再三。而肉質甘甜的白斬土雞，選用不肥不油且皮薄的珍珠雞，是來店必點。白斬土雞堅持不賣隔夜，一定得先預約才能品嚐到。餐後來杯特調桂花濃茶，消油解膩，可說是絕佳的搭配。在地食材，分享善緣道地客家菜的傳承、創新與推廣是善園的責任。2011年起，第二代亦投身善園的經營行列，引入電子資訊業觀念，進行客戶資料管理，同時調整空間。未來將採用更多的在地食材，支持桃園在地農友，並且希望至北桃園展店，加強E化管理，與更多人分享這份善緣。",
+        "Zipcode": "324",
+        "District": "平鎮區",
+        "Address": "環南路三段315號",
+        "East-Longitude": "121.22456",
+        "North-Latitude": "24.94157",
+        "Phones": {
+          "Phone": [
+            "886-3-4683392",
+            "886-9-32174666"
+          ]
+        },
+        "Faxes": null,
+        "Emails": {
+          "Email": [
+            "kevinsan002@gmail.com",
+            "kevinsan001@gmail.com"
+          ]
+        },
+        "Open-Time": "11:00-14:00；17:00-21:00 每週一公休",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位",
+            "桃園市民卡優惠"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9252/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9255/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9257/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9258/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9263/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15443/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15444/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15446/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15447/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15448/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15449/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15453/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15454/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15457/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15458/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/15459/640x480",
+              "Subject": "善園客家小館",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": {
+            "Src": "https://www.facebook.com/%E5%96%84%E5%9C%92%E5%AE%A2%E5%AE%B6%E5%B0%8F%E9%A4%A8-618482694924930/",
+            "Subject": "FB粉絲團"
+          }
+        },
+        "Posted": "2015/02/05 15:05:20",
+        "Modified": "2026/06/05 15:31:31"
+      },
+      {
+        "Id": "413",
+        "TYWebsite": "travel.tycg.gov.tw/zh-tw/consume/detail/413",
+        "Classes": {
+          "Class": [
+            "石門活魚",
+            "客家料理",
+            "金牌好店"
+          ]
+        },
+        "Name": "",
+        "Description": "好客之都Ⅲ",
+        "Zipcode": "325",
+        "District": "龍潭區",
+        "Address": "中正路三坑段779號",
+        "East-Longitude": "121.24365",
+        "North-Latitude": "24.83092",
+        "Phones": {
+          "Phone": [
+            "886-3-4713279",
+            "886-3-4711561"
+          ]
+        },
+        "Faxes": {
+          "Fax": "886-3-4711561"
+        },
+        "Emails": null,
+        "Open-Time": "平日09:30-20:30，週二09:30-14:00，假日09:00~21:00",
+        "Charge": "",
+        "Booking": "",
+        "Parking": "停車位約50格",
+        "Facilities": {
+          "Facility": [
+            "冷氣空調",
+            "餐飲",
+            "停車位",
+            "可攜寵物",
+            "無障礙設施"
+          ]
+        },
+        "Images": {
+          "Image": [
+            {
+              "Src": "https://travel.tycg.gov.tw/image/8542/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9526/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9527/640x480",
+              "Subject": "用餐環境全景",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9528/640x480",
+              "Subject": "主打餐點",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9529/640x480",
+              "Subject": "餐廳外觀",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9533/640x480",
+              "Subject": "餐廳用餐環境",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9534/640x480",
+              "Subject": "招牌菜",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9535/640x480",
+              "Subject": "特色餐點",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9537/640x480",
+              "Subject": "主廚推薦",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9563/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9579/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/9581/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/12907/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            },
+            {
+              "Src": "https://travel.tycg.gov.tw/image/12908/640x480",
+              "Subject": "",
+              "Ext": ".jpg"
+            }
+          ]
+        },
+        "Links": {
+          "Link": {
+            "Src": "https://www.facebook.com/profile.php?id=100064209360025",
+            "Subject": "FB粉絲團"
+          }
+        },
+        "Posted": "2008/10/23 09:26:54",
+        "Modified": "2026/06/04 15:27:35"
+      }
+    ]
+  }
+}

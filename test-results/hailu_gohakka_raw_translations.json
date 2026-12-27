@@ -1,0 +1,50 @@
+{
+  "source": "請給我一杯熱茶。",
+  "dialect": "hailu",
+  "hakka": [
+    "請分𠊎一杯燒茶。"
+  ],
+  "mandarin": "請給我一杯熱茶。",
+  "pinyin": [],
+  "reviewed": false,
+  "provider": "gohakka_infra",
+  "candidates": [
+    {
+      "text": "請分𠊎一杯燒茶。",
+      "probability": 0.9084946962388364
+    },
+    {
+      "text": "請一杯燒茶分𠊎食。",
+      "probability": 0.04848870391419724
+    },
+    {
+      "text": "請一杯燒茶分𠊎。",
+      "probability": 0.04301659984696639
+    }
+  ],
+  "raw": {
+    "object": "translation",
+    "text": "請分𠊎一杯燒茶。",
+    "source": "mandarin",
+    "target": "hakka",
+    "dialect_id": "hailu",
+    "model_id": "voxmosa-hakka-mt-qwen3-4b",
+    "inference_time_ms": 499,
+    "request_id": "3c7518d1-f519-4103-8eaa-5ce9c7789fda",
+    "candidates": [
+      {
+        "text": "請分𠊎一杯燒茶。",
+        "probability": 0.9084946962388364
+      },
+      {
+        "text": "請一杯燒茶分𠊎食。",
+        "probability": 0.04848870391419724
+      },
+      {
+        "text": "請一杯燒茶分𠊎。",
+        "probability": 0.04301659984696639
+      }
+    ]
+  },
+  "notice": "機器翻譯未經覆核；候選相對機率不是正確率。新版服務未附拼音。"
+}

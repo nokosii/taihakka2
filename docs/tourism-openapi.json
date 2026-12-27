@@ -1,0 +1,2315 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "version": "V1",
+    "title": "開放資料平台",
+    "description": "本開放資料平台透過swagger套件提供，<br/>各 API 所提供之 .csv 檔案更新時間為每一天 00:00。(如開啟 .csv時遇到亂碼，請見<a href=\"http://data.gov.tw/node/18765\" title=\"政府資料開放平臺(另開視窗)\"  target=\"_blank\">政府資料開放平臺</a>)<br/>更多資訊盡在<a href=\"http://travel.tycg.gov.tw\" title=\"桃園觀光旅遊網(另開視窗)\"  target=\"_blank\">桃園觀光旅遊網</a>",
+    "x-swagger-net-version": "8.5.12.001"
+  },
+  "host": "travel.tycg.gov.tw",
+  "basePath": "/open-api",
+  "schemes": [
+    "https"
+  ],
+  "paths": {
+    "/{lang}/Event/News": {
+      "get": {
+        "tags": [
+          "Event"
+        ],
+        "summary": "最新消息",
+        "description": "這是最新消息<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-News<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=News\" title=\"最新消息(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=News\" title=\"最新消息(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=News\" title=\"最新消息(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=News\" title=\"最新消息(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=News\" title=\"最新消息(.csv)\">韓文</a>)",
+        "operationId": "Event_News",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "分類<br/>(觀光訊息&emsp;新聞稿)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "觀光訊息",
+                "新聞稿"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          {
+            "name": "begin",
+            "in": "query",
+            "description": "開始日期",
+            "required": false,
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "name": "end",
+            "in": "query",
+            "description": "結束日期",
+            "required": false,
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Event/Calendar": {
+      "get": {
+        "tags": [
+          "Event"
+        ],
+        "summary": "觀光行事曆",
+        "description": "這是觀光行事曆<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文<br />\r\n回傳資料說明請見下方Model-Calendar<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Calendar\" title=\"觀光行事曆(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Calendar\" title=\"觀光行事曆(.csv)\">簡体中文</a>)",
+        "operationId": "Event_Calendar",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "description": "年份",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Event/Activity": {
+      "get": {
+        "tags": [
+          "Event"
+        ],
+        "summary": "本季活動",
+        "description": "這是本季活動<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文<br />\r\n回傳資料說明請見下方Model-Activity<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Activity\" title=\"本季活動(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Activity\" title=\"本季活動(.csv)\">簡体中文</a>)",
+        "operationId": "Event_Activity",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Media/Album": {
+      "get": {
+        "tags": [
+          "Media"
+        ],
+        "summary": "觀光相簿",
+        "description": "這是觀光相簿<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-Album<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Album\" title=\"觀光相簿(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Album\" title=\"觀光相簿(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Album\" title=\"觀光相簿(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Album\" title=\"觀光相簿(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=Album\" title=\"觀光相簿(.csv)\">韓文</a>)",
+        "operationId": "Media_Album",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Media/Video": {
+      "get": {
+        "tags": [
+          "Media"
+        ],
+        "summary": "多媒體影音",
+        "description": "這是多媒體影音<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文<br />\r\n回傳資料說明請見下方Model-Video<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Video\" title=\"多媒體影音(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Video\" title=\"多媒體影音(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Video\" title=\"多媒體影音(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Video\" title=\"多媒體影音(.csv)\">日文</a>)",
+        "operationId": "Media_Video",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Media/Publication": {
+      "get": {
+        "tags": [
+          "Media"
+        ],
+        "summary": "文宣出版品",
+        "description": "這是文宣出版品<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-Publication<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Publication\" title=\"文宣出版品(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Publication\" title=\"文宣出版品(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Publication\" title=\"文宣出版品(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Publication\" title=\"文宣出版品(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=Publication\" title=\"文宣出版品(.csv)\">韓文</a>)",
+        "operationId": "Media_Publication",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "分類<br/>(folding:摺頁海報&emsp;book:簡冊書籍&emsp;media:多媒體&emsp;others:其他)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "folding",
+                "book",
+                "media",
+                "others"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 4,
+            "uniqueItems": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Media/Audio": {
+      "get": {
+        "tags": [
+          "Media"
+        ],
+        "summary": "語音導覽",
+        "description": "這是語音導覽<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文<br />\r\n回傳資料說明請見下方Model-Audio<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Audio\" title=\"語音導覽(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Audio\" title=\"語音導覽(.csv)\">簡体中文</a>)",
+        "operationId": "Media_Audio",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "分類<br/>(兩蔣文化園區-慈湖&emsp;兩蔣文化園區-後慈湖&emsp;兩蔣文化園區-角板山行館&emsp;兩蔣文化園區-大溪老街&emsp;臺灣好行-小烏來線&emsp;臺灣好行-大溪快線&emsp;臺灣好行-石門水庫線&emsp;兩蔣文化園區-大溪陵寢&emsp;桃園智慧遊-角板山遊憩區&emsp;桃園智慧遊-小烏來遊憩區&emsp;桃園智慧遊-羅浮遊憩區&emsp;桃園智慧遊-大溪老街&emsp;虎頭山公園)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "兩蔣文化園區-慈湖",
+                "兩蔣文化園區-後慈湖",
+                "兩蔣文化園區-角板山行館",
+                "兩蔣文化園區-大溪老街",
+                "臺灣好行-小烏來線",
+                "臺灣好行-大溪快線",
+                "臺灣好行-石門水庫線",
+                "兩蔣文化園區-大溪陵寢",
+                "桃園智慧遊-角板山遊憩區",
+                "桃園智慧遊-小烏來遊憩區",
+                "桃園智慧遊-羅浮遊憩區",
+                "桃園智慧遊-大溪老街",
+                "虎頭山公園"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 13,
+            "uniqueItems": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Shop/Consume": {
+      "get": {
+        "tags": [
+          "Shop"
+        ],
+        "summary": "美食",
+        "description": "這是美食<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文<br />\r\n回傳資料說明請見下方Model-Consume<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Consume\" title=\"美食(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Consume\" title=\"美食(.csv)\">簡体中文</a>)",
+        "operationId": "Shop_Consume",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          {
+            "name": "regions",
+            "in": "query",
+            "description": "行政區<br/>(taoyuan:桃園區&emsp;zhongli:中壢區&emsp;pingzhen:平鎮區&emsp;bade:八德區&emsp;yangmei:楊梅區&emsp;daxi:大溪區&emsp;luzhu:蘆竹區&emsp;dayuan:大園區&emsp;guishan:龜山區&emsp;xinwu:新屋區&emsp;guanyin:觀音區&emsp;fuxing:復興區&emsp;longtan:龍潭區)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "taoyuan",
+                "zhongli",
+                "pingzhen",
+                "bade",
+                "yangmei",
+                "daxi",
+                "luzhu",
+                "dayuan",
+                "guishan",
+                "xinwu",
+                "guanyin",
+                "fuxing",
+                "longtan"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 13,
+            "uniqueItems": true
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "分類<br/>(station-front-shopping-district:桃園站前商圈&emsp;shihmen-live-fish:石門活魚&emsp;longgang-migan:龍岡米干&emsp;hakka-cuisine:客家料理&emsp;great-shops:金牌好店&emsp;top-10-gifts:金牌好禮&emsp;night-markets:夜市&emsp;muslim-restaurants:穆斯林餐廳&emsp;hot-spring:溫泉&emsp;tourism-factory:觀光工廠&emsp;shopping-malls:百貨商場&emsp;market:市集名攤&emsp;daxi-old-town:大溪老城區&emsp;珍珠店家&emsp;other:其他&emsp;cultural-and-artistic-activities:體驗&emsp;industry-hall:產業文化館&emsp;business-district:商圈&emsp;unusual-restaurant:特色餐廳&emsp;pet-friendly:寵物友善餐廳&emsp;guide-shop:智慧導遊店家)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "station-front-shopping-district",
+                "shihmen-live-fish",
+                "longgang-migan",
+                "hakka-cuisine",
+                "great-shops",
+                "top-10-gifts",
+                "night-markets",
+                "muslim-restaurants",
+                "hot-spring",
+                "tourism-factory",
+                "shopping-malls",
+                "market",
+                "daxi-old-town",
+                "珍珠店家",
+                "other",
+                "cultural-and-artistic-activities",
+                "industry-hall",
+                "business-district",
+                "unusual-restaurant",
+                "pet-friendly",
+                "guide-shop"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 21,
+            "uniqueItems": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Shop/Accommodation": {
+      "get": {
+        "tags": [
+          "Shop"
+        ],
+        "summary": "住宿",
+        "description": "這是住宿<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-Accommodation<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Accommodation\" title=\"住宿(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Accommodation\" title=\"住宿(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Accommodation\" title=\"住宿(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Accommodation\" title=\"住宿(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=Accommodation\" title=\"住宿(.csv)\">韓文</a>)",
+        "operationId": "Shop_Accommodation",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          {
+            "name": "regions",
+            "in": "query",
+            "description": "行政區<br/>(taoyuan:桃園區&emsp;zhongli:中壢區&emsp;pingzhen:平鎮區&emsp;bade:八德區&emsp;yangmei:楊梅區&emsp;daxi:大溪區&emsp;luzhu:蘆竹區&emsp;dayuan:大園區&emsp;guishan:龜山區&emsp;xinwu:新屋區&emsp;guanyin:觀音區&emsp;fuxing:復興區&emsp;longtan:龍潭區)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "taoyuan",
+                "zhongli",
+                "pingzhen",
+                "bade",
+                "yangmei",
+                "daxi",
+                "luzhu",
+                "dayuan",
+                "guishan",
+                "xinwu",
+                "guanyin",
+                "fuxing",
+                "longtan"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 13,
+            "uniqueItems": true
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "分類<br/>(tourist-hotels:觀光旅館&emsp;business-hotels:商務旅館&emsp;motels:汽車旅館&emsp;b-bs:民宿)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "tourist-hotels",
+                "business-hotels",
+                "motels",
+                "b-bs"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 4,
+            "uniqueItems": true
+          },
+          {
+            "name": "certification",
+            "in": "query",
+            "description": "標章<br/>(star:一星級&emsp;two-star:二星級&emsp;three-star:三星級&emsp;four-star:四星級&emsp;five-star:五星級)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "star",
+                "two-star",
+                "three-star",
+                "four-star",
+                "five-star"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 5,
+            "uniqueItems": true
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Shop/Coupon": {
+      "get": {
+        "tags": [
+          "Shop"
+        ],
+        "summary": "優惠情報",
+        "description": "這是優惠情報<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文<br />\r\n回傳資料說明請見下方Model-Coupon<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Coupon\" title=\"優惠情報(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Coupon\" title=\"優惠情報(.csv)\">簡体中文</a>)",
+        "operationId": "Shop_Coupon",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "begin",
+            "in": "query",
+            "description": "開始日期",
+            "required": false,
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "name": "end",
+            "in": "query",
+            "description": "結束日期",
+            "required": false,
+            "type": "string",
+            "format": "date-time"
+          },
+          {
+            "name": "shopType",
+            "in": "query",
+            "description": "類型<br/>(Consume:消費; Accommodation:住宿)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "Consume",
+                "Accommodation"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Travel/Attraction": {
+      "get": {
+        "tags": [
+          "Travel"
+        ],
+        "summary": "熱門景點",
+        "description": "這是熱門景點<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-Attraction<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Attraction\" title=\"熱門景點(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Attraction\" title=\"熱門景點(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Attraction\" title=\"熱門景點(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Attraction\" title=\"熱門景點(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=Attraction\" title=\"熱門景點(.csv)\">韓文</a>)",
+        "operationId": "Travel_Attraction",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "regions",
+            "in": "query",
+            "description": "行政區<br/>(taoyuan:桃園區&emsp;zhongli:中壢區&emsp;pingzhen:平鎮區&emsp;bade:八德區&emsp;yangmei:楊梅區&emsp;daxi:大溪區&emsp;luzhu:蘆竹區&emsp;dayuan:大園區&emsp;guishan:龜山區&emsp;xinwu:新屋區&emsp;guanyin:觀音區&emsp;fuxing:復興區&emsp;longtan:龍潭區)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "taoyuan",
+                "zhongli",
+                "pingzhen",
+                "bade",
+                "yangmei",
+                "daxi",
+                "luzhu",
+                "dayuan",
+                "guishan",
+                "xinwu",
+                "guanyin",
+                "fuxing",
+                "longtan"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 13,
+            "uniqueItems": true
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "熱門景點<br/>(daxi-a-presidential-township:大溪總統鎮&emsp;indigenous-homelands:北橫原鄉&emsp;hidden-paradises-near-shihmen-reservoir:石門秘境&emsp;hutou-mountain:虎頭山&emsp;windchasing-on-the-coast:濱海追風&emsp;nature-and-biodiversity:自然生態&emsp;gardens-and-farms:草花農場&emsp;riversides-and-ponds:水岸陂塘&emsp;factory-tours:觀光工廠&emsp;shopping-and-entertainment:遊樂購物&emsp;leisure-hiking:休閒健走&emsp;culture-and-history:歷史人文&emsp;city-level-scenic-areas:市級風景區&emsp;industry-hall:產業文化館)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "daxi-a-presidential-township",
+                "indigenous-homelands",
+                "hidden-paradises-near-shihmen-reservoir",
+                "hutou-mountain",
+                "windchasing-on-the-coast",
+                "nature-and-biodiversity",
+                "gardens-and-farms",
+                "riversides-and-ponds",
+                "factory-tours",
+                "shopping-and-entertainment",
+                "leisure-hiking",
+                "culture-and-history",
+                "city-level-scenic-areas",
+                "industry-hall"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 14,
+            "uniqueItems": true
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Travel/Tour": {
+      "get": {
+        "tags": [
+          "Travel"
+        ],
+        "summary": "推薦遊程",
+        "description": "這是推薦遊程<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文 ja:日文 ko:韓文<br />\r\n回傳資料說明請見下方Model-Tour<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Tour\" title=\"推薦遊程(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Tour\" title=\"推薦遊程(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Tour\" title=\"推薦遊程(.csv)\">英文</a>、<a href=\"/open-api/home/csv?lang=ja&amp;api=Tour\" title=\"推薦遊程(.csv)\">日文</a>、<a href=\"/open-api/home/csv?lang=ko&amp;api=Tour\" title=\"推薦遊程(.csv)\">韓文</a>)",
+        "operationId": "Travel_Tour",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "description": "行程類型",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "season",
+            "in": "query",
+            "description": "旅遊季節<br/>(1:春; 2:夏; 3:秋; 4:冬)",
+            "required": false,
+            "items": {
+              "type": "string",
+              "enum": [
+                "1",
+                "2",
+                "3",
+                "4"
+              ]
+            },
+            "collectionFormat": "csv",
+            "type": "array",
+            "default": "不限",
+            "maxItems": 4,
+            "uniqueItems": true
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Travel/Visitor-Center": {
+      "get": {
+        "tags": [
+          "Travel"
+        ],
+        "summary": "旅遊諮詢",
+        "description": "這是旅遊諮詢<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文<br />\r\n回傳資料說明請見下方Model-VisitorCenter<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Visitor-Center\" title=\"旅遊諮詢(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Visitor-Center\" title=\"旅遊諮詢(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Visitor-Center\" title=\"旅遊諮詢(.csv)\">英文</a>)",
+        "operationId": "Travel_Visitor-Center",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    },
+    "/{lang}/Travel/Touristinformation-Center": {
+      "get": {
+        "tags": [
+          "Travel"
+        ],
+        "summary": "借問站/旅遊資訊站",
+        "description": "這是借問站&amp;旅遊資訊站<br />\r\n語系(lang)的對應參數為 zh-tw:正體中文 zh-cn:簡体中文 en:英文<br />\r\n回傳資料說明請見下方Model-TouristinformationCenter<br />\r\n若要下載CSV請依據需求語系下載(<a href=\"/open-api/home/csv?lang=zh-tw&amp;api=Touristinformation-Center\" title=\"借問站&amp;旅遊資訊站(.csv)\">正體中文</a>、<a href=\"/open-api/home/csv?lang=zh-cn&amp;api=Touristinformation-Center\" title=\"借問站&amp;旅遊資訊站(.csv)\">簡体中文</a>、<a href=\"/open-api/home/csv?lang=en&amp;api=Touristinformation-Center\" title=\"借問站&amp;旅遊資訊站(.csv)\">英文</a>)",
+        "operationId": "Travel_Touristinformation-Center",
+        "consumes": [],
+        "produces": [
+          "application/json",
+          "text/json",
+          "application/xml",
+          "text/xml"
+        ],
+        "parameters": [
+          {
+            "name": "lang",
+            "in": "path",
+            "description": "語系",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "頁數",
+            "required": false,
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "204": {
+            "description": "No Content"
+          },
+          "403": {
+            "description": "Forbidden"
+          },
+          "404": {
+            "description": "Not Found"
+          },
+          "500": {
+            "description": "System Busy"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "News": {
+      "description": "新聞",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Start": {
+          "description": "資訊揭露時間",
+          "type": "string"
+        },
+        "End": {
+          "description": "資訊屏蔽時間",
+          "type": "string"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Files": {
+          "description": "相關附件",
+          "items": {
+            "$ref": "#/definitions/File"
+          },
+          "xml": {
+            "name": "File",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "News"
+      },
+      "type": "object"
+    },
+    "Declaration": {
+      "description": "宣告",
+      "properties": {
+        "Orgname": {
+          "description": "政府機關代碼",
+          "type": "string"
+        },
+        "SiteName": {
+          "description": "網站名稱",
+          "type": "string"
+        },
+        "Total": {
+          "description": "資料總筆數",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Official-WebSite": {
+          "description": "官方網站",
+          "type": "string"
+        },
+        "Updated": {
+          "description": "更新時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Declaration"
+      },
+      "type": "object"
+    },
+    "Image": {
+      "description": "相關圖片",
+      "properties": {
+        "Src": {
+          "description": "圖片位址",
+          "type": "string"
+        },
+        "Subject": {
+          "description": "主旨",
+          "type": "string"
+        },
+        "Ext": {
+          "description": "格式",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Image"
+      },
+      "type": "object"
+    },
+    "File": {
+      "description": "相關附件",
+      "properties": {
+        "Src": {
+          "description": "附件位址",
+          "type": "string"
+        },
+        "Subject": {
+          "description": "主旨",
+          "type": "string"
+        },
+        "Ext": {
+          "description": "格式",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "File"
+      },
+      "type": "object"
+    },
+    "Link": {
+      "description": "相關連結",
+      "properties": {
+        "Src": {
+          "description": "連結位址",
+          "type": "string"
+        },
+        "Subject": {
+          "description": "主旨",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Link"
+      },
+      "type": "object"
+    },
+    "Calendar": {
+      "description": "觀光行事曆",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Pending": {
+          "description": "尚待主辦單位公佈",
+          "type": "boolean"
+        },
+        "Start": {
+          "description": "活動開始時間",
+          "type": "string"
+        },
+        "End": {
+          "description": "活動結束時間",
+          "type": "string"
+        },
+        "OnlyHoliday": {
+          "description": "僅假日",
+          "type": "boolean"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Files": {
+          "description": "相關附件",
+          "items": {
+            "$ref": "#/definitions/File"
+          },
+          "xml": {
+            "name": "File",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Calendar"
+      },
+      "type": "object"
+    },
+    "Activity": {
+      "description": "本季活動",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Website": {
+          "description": "活動網址",
+          "type": "string"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Start": {
+          "description": "資訊揭露時間",
+          "type": "string"
+        },
+        "End": {
+          "description": "資訊屏蔽時間",
+          "type": "string"
+        },
+        "Image": {
+          "$ref": "#/definitions/Image",
+          "description": "相關圖片"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Activity"
+      },
+      "type": "object"
+    },
+    "Album": {
+      "description": "觀光相簿",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Album"
+      },
+      "type": "object"
+    },
+    "Video": {
+      "description": "多媒體影音",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Films": {
+          "description": "相關影音",
+          "items": {
+            "$ref": "#/definitions/Film"
+          },
+          "xml": {
+            "name": "Film",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Video"
+      },
+      "type": "object"
+    },
+    "Film": {
+      "description": "多媒體影音",
+      "properties": {
+        "Src": {
+          "description": "影音位址",
+          "type": "string"
+        },
+        "Subject": {
+          "description": "主旨",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Film"
+      },
+      "type": "object"
+    },
+    "Publication": {
+      "description": "文宣出版品",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Files": {
+          "description": "相關附件",
+          "items": {
+            "$ref": "#/definitions/File"
+          },
+          "xml": {
+            "name": "File",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Publication"
+      },
+      "type": "object"
+    },
+    "Audio": {
+      "description": "語音導覽",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Src": {
+          "description": "語音網址",
+          "type": "string"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Audio"
+      },
+      "type": "object"
+    },
+    "Consume": {
+      "description": "美食",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Zipcode": {
+          "description": "郵遞區號",
+          "type": "string"
+        },
+        "District": {
+          "description": "行政區",
+          "type": "string"
+        },
+        "Address": {
+          "description": "地址",
+          "type": "string"
+        },
+        "East-Longitude": {
+          "description": "東經",
+          "type": "string"
+        },
+        "North-Latitude": {
+          "description": "北緯",
+          "type": "string"
+        },
+        "Phones": {
+          "description": "電話",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Faxes": {
+          "description": "傳真",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Emails": {
+          "description": "電子郵件",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Open-Time": {
+          "description": "營業時間",
+          "type": "string"
+        },
+        "Charge": {
+          "description": "消費資訊",
+          "type": "string"
+        },
+        "Booking": {
+          "description": "預約/注意事項",
+          "type": "string"
+        },
+        "Parking": {
+          "description": "停車資訊",
+          "type": "string"
+        },
+        "Facilities": {
+          "description": "服務設施",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Consume"
+      },
+      "type": "object"
+    },
+    "Accommodation": {
+      "description": "住宿",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Stars": {
+          "description": "星等",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Certifications": {
+          "description": "認證與標章",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Registrations": {
+          "description": "登記證號",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Zipcode": {
+          "description": "郵遞區號",
+          "type": "string"
+        },
+        "District": {
+          "description": "行政區",
+          "type": "string"
+        },
+        "Address": {
+          "description": "地址",
+          "type": "string"
+        },
+        "East-Longitude": {
+          "description": "東經",
+          "type": "string"
+        },
+        "North-Latitude": {
+          "description": "北緯",
+          "type": "string"
+        },
+        "Phones": {
+          "description": "電話",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Faxes": {
+          "description": "傳真",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Emails": {
+          "description": "電子郵件",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Open-Time": {
+          "description": "營業時間",
+          "type": "string"
+        },
+        "Charge": {
+          "description": "消費資訊",
+          "type": "string"
+        },
+        "Booking": {
+          "description": "預約/注意事項",
+          "type": "string"
+        },
+        "Parking": {
+          "description": "停車資訊",
+          "type": "string"
+        },
+        "Facilities": {
+          "description": "服務設施",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Accommodation"
+      },
+      "type": "object"
+    },
+    "Coupon": {
+      "description": "優惠情報",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Start": {
+          "description": "優惠開始時間",
+          "type": "string"
+        },
+        "End": {
+          "description": "優惠結束時間",
+          "type": "string"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Coupon"
+      },
+      "type": "object"
+    },
+    "Attraction": {
+      "description": "熱門景點",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Zipcode": {
+          "description": "郵遞區號",
+          "type": "string"
+        },
+        "District": {
+          "description": "行政區",
+          "type": "string"
+        },
+        "Address": {
+          "description": "地址",
+          "type": "string"
+        },
+        "East-Longitude": {
+          "description": "東經",
+          "type": "string"
+        },
+        "North-Latitude": {
+          "description": "北緯",
+          "type": "string"
+        },
+        "Phone": {
+          "description": "電話",
+          "type": "string"
+        },
+        "Fax": {
+          "description": "傳真",
+          "type": "string"
+        },
+        "Email": {
+          "description": "電子郵件",
+          "type": "string"
+        },
+        "Open-Time": {
+          "description": "營業時間",
+          "type": "string"
+        },
+        "Ticket": {
+          "description": "門票資訊",
+          "type": "string"
+        },
+        "Remind": {
+          "description": "旅遊叮嚀",
+          "type": "string"
+        },
+        "Parking": {
+          "description": "停車資訊",
+          "type": "string"
+        },
+        "Facilities": {
+          "description": "服務設施",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Images": {
+          "description": "相關圖片",
+          "items": {
+            "$ref": "#/definitions/Image"
+          },
+          "xml": {
+            "name": "Image",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Links": {
+          "description": "相關連結",
+          "items": {
+            "$ref": "#/definitions/Link"
+          },
+          "xml": {
+            "name": "Link",
+            "wrapped": true
+          },
+          "type": "array"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Attraction"
+      },
+      "type": "object"
+    },
+    "Tour": {
+      "description": "推薦遊程",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "TYWebsite": {
+          "description": "對應桃園觀光導覽網網址",
+          "type": "string"
+        },
+        "Classes": {
+          "description": "分類",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Author": {
+          "description": "作者",
+          "type": "string"
+        },
+        "Season": {
+          "description": "推薦遊玩季節",
+          "type": "string"
+        },
+        "Transportations": {
+          "description": "交通工具",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Targets": {
+          "description": "適合對象",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "Consume": {
+          "description": "花費資訊",
+          "type": "string"
+        },
+        "Remark": {
+          "description": "旅遊叮嚀",
+          "type": "string"
+        },
+        "Note": {
+          "description": "旅遊筆記",
+          "type": "string"
+        },
+        "Image": {
+          "$ref": "#/definitions/Image",
+          "description": "相關圖片"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "Tour"
+      },
+      "type": "object"
+    },
+    "VisitorCenter": {
+      "description": "旅遊諮詢",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Zipcode": {
+          "description": "郵遞區號",
+          "type": "string"
+        },
+        "District": {
+          "description": "行政區",
+          "type": "string"
+        },
+        "Address": {
+          "description": "地址",
+          "type": "string"
+        },
+        "Phone": {
+          "description": "電話",
+          "type": "string"
+        },
+        "Open-Time": {
+          "description": "營業時間",
+          "type": "string"
+        },
+        "Image": {
+          "$ref": "#/definitions/Image",
+          "description": "相關圖片"
+        },
+        "Link": {
+          "$ref": "#/definitions/Link",
+          "description": "相關連結"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "VisitorCenter"
+      },
+      "type": "object"
+    },
+    "TouristinformationCenter": {
+      "description": "借問站&amp;旅遊資訊站",
+      "properties": {
+        "Declaration": {
+          "$ref": "#/definitions/Declaration",
+          "description": "宣告"
+        },
+        "Id": {
+          "description": "編號",
+          "type": "integer",
+          "format": "int32"
+        },
+        "Name": {
+          "description": "標題",
+          "type": "string"
+        },
+        "Description": {
+          "description": "描述",
+          "type": "string"
+        },
+        "Zipcode": {
+          "description": "郵遞區號",
+          "type": "string"
+        },
+        "District": {
+          "description": "行政區",
+          "type": "string"
+        },
+        "Address": {
+          "description": "地址",
+          "type": "string"
+        },
+        "Phone": {
+          "description": "電話",
+          "type": "string"
+        },
+        "Open-Time": {
+          "description": "營業時間",
+          "type": "string"
+        },
+        "Image": {
+          "$ref": "#/definitions/Image",
+          "description": "相關圖片"
+        },
+        "Link": {
+          "$ref": "#/definitions/Link",
+          "description": "相關連結"
+        },
+        "Posted": {
+          "description": "發佈時間",
+          "type": "string"
+        },
+        "Modified": {
+          "description": "最後修改時間",
+          "type": "string"
+        }
+      },
+      "xml": {
+        "name": "TouristinformationCenter"
+      },
+      "type": "object"
+    }
+  },
+  "tags": [
+    {
+      "name": "Event",
+      "description": "新聞"
+    },
+    {
+      "name": "Media",
+      "description": "影音"
+    },
+    {
+      "name": "Shop",
+      "description": "店家"
+    },
+    {
+      "name": "Travel",
+      "description": "旅行"
+    }
+  ]
+}
