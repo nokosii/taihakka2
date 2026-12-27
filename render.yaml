@@ -29,6 +29,10 @@ services:
         value: https://gi.ouob.net
       - key: GOHAKKA_BASE_URL
         value: https://api.gohakka.org
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
       - key: DATABASE_URL
         fromDatabase:
           name: taihakka-phase2-db
