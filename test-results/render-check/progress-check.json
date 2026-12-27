@@ -1,0 +1,60 @@
+{
+  "base": "https://taihakka2.onrender.com",
+  "checks": [
+    {
+      "case": "new-visitor",
+      "status": 200,
+      "completed": [],
+      "points": 0,
+      "services": {
+        "gohakka": false,
+        "hakkagpt": false,
+        "tourism": true
+      },
+      "cookie_secure": false,
+      "cookie_httpOnly": true,
+      "hsts": null
+    },
+    {
+      "case": "complete-first-station-1",
+      "status": 200,
+      "data": {
+        "completed": [
+          1
+        ],
+        "points": 100,
+        "notice": "先導版蓋章記錄完成體驗，不作為客語能力認證。"
+      }
+    },
+    {
+      "case": "complete-first-station-2",
+      "status": 200,
+      "data": {
+        "completed": [
+          1
+        ],
+        "points": 100,
+        "notice": "先導版蓋章記錄完成體驗，不作為客語能力認證。"
+      }
+    },
+    {
+      "case": "readback-new-connection-same-cookie",
+      "status": 200,
+      "completed": [
+        1
+      ],
+      "points": 100
+    },
+    {
+      "case": "isolated-new-visitor",
+      "status": 200,
+      "completed": [],
+      "points": 0
+    },
+    {
+      "case": "asr-configuration-only-synthetic-silence",
+      "status": 503,
+      "detail": "尚未設定 GoHakka API 金鑰；可先體驗車票與教材流程。"
+    }
+  ]
+}

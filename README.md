@@ -2,7 +2,9 @@
 
 以現行 taihakka.org 的品牌、角色陪伴及四縣／海陸雙腔體驗為起點，建立「客庄車票旅程」RWD Web App。本目錄是一個可獨立執行、上傳 GitHub 及部署 Render 的**先導實作**，不是整個十個月採購案的驗收成品。
 
-本次決策：使用 GoHakka；**HakkaGPT 暫不連接**；加入桃園官方觀光 Open API；先完成本機可檢視成果，尚未上傳 GitHub 或建立任何 Render 付費資源。
+服務決策：使用 GoHakka；**HakkaGPT 暫不連接**；保留桃園官方觀光 Open API。使用者已將原先導版部署至 nokosii/taihakka2 與 Render；本次新增功能須經合併與部署後才會出現在正式站，本次沒有建立或購買新的 Render 資源。
+
+新增整合：探索桃園頁預設使用附件建置的311筆、13區景點資料庫，提供全庫搜尋、行政區篩選、分頁與原文溯源。點選景點可請 Gemini 整理特色並帶到客語練習；設定 `GEMINI_API_KEY` 與 `GEMINI_MODEL` 即可啟用。HakkaGPT 仍停用。詳見 [景點資料庫與 Gemini 說明](docs/TOURISM_DATABASE.md)。
 
 ## 已實作
 

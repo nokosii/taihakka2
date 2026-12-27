@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "seconds": 2.92,
+  "place": "大溪老街",
+  "id": "xlsx-4529e47dbed2d866-49",
+  "detail": null,
+  "model": "gemini-2.5-flash",
+  "cached": false,
+  "features": 2,
+  "allEvidenceInSource": true,
+  "readback_cached": true
+}

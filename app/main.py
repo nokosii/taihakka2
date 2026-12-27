@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Literal
 from urllib.parse import urlsplit
 
-from fastapi import FastAPI, Request, HTTPException, UploadFile, File, Form, Depends
+from fastapi import FastAPI, Request, HTTPException, UploadFile, File, Form, Depends, Query
 from fastapi.responses import FileResponse, Response, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -20,6 +20,8 @@ from starlette.middleware.sessions import SessionMiddleware
 from .db import Base, engine, Session, Completion, Material
 from .catalog import STATIONS, READINGS
 from .services import gohakka, tourism, translate_text
+from .places import ensure_seed, list_places, get_place
+from .gemini_places import explain as explain_place
 
 ROOT = Path(__file__).parent.parent
 PRODUCTION = os.getenv("APP_ENV") == "production"
@@ -30,6 +32,7 @@ if PRODUCTION and len(os.getenv("SESSION_SECRET", "")) < 32:
 @asynccontextmanager
 async def lifespan(app):
     Base.metadata.create_all(engine)
+    ensure_seed()
     yield
 
 app = FastAPI(title="TAiHakka 第二期", version="0.1.0", lifespan=lifespan)
@@ -117,7 +120,8 @@ def bootstrap(request: Request):
         done = list(db.scalars(select(Completion.station).where(Completion.learner == uid)))
     return {"stations": STATIONS, "readings": READINGS, "completed": sorted(done), "points": len(done) * 100,
         "teacher": bool(request.session.get("teacher")),
-        "services": {"gohakka": bool(os.getenv("GOHAKKA_TOKEN") or os.getenv("GOHAKKA_TRANSLATE_TOKEN")), "hakkagpt": False, "tourism": True},
+        "services": {"gohakka": bool(os.getenv("GOHAKKA_TOKEN") or os.getenv("GOHAKKA_TRANSLATE_TOKEN")), "hakkagpt": False, "tourism": True,
+            "gemini": bool(os.getenv("GEMINI_API_KEY"))},
         "mode": "pilot", "notice": "先導開發版：客語教材待審校；HakkaGPT 依指示停用。"}
 
 @app.post("/api/translate")
@@ -187,6 +191,34 @@ async def voice_preview(text: str = Form(..., min_length=1, max_length=300), ref
 @app.get("/api/tourism/{kind}")
 async def get_tourism(kind: Literal["attractions", "activities", "food", "calendar"]):
     return await tourism(kind)
+
+@app.get("/api/places")
+def places(q: str = Query("", max_length=100), district: str = Query("", max_length=20),
+    page: int = Query(1, ge=1, le=10000), page_size: int = Query(18, ge=1, le=100)):
+    return list_places(q, district, page, page_size)
+
+@app.get("/api/places/{place_id}")
+def place_detail(place_id: str):
+    return get_place(place_id)
+
+explanation_limits = defaultdict(deque)
+
+@app.post("/api/places/{place_id}/explanation")
+async def place_explanation(place_id: str, request: Request):
+    place = get_place(place_id)
+    ip = request.client.host if request.client else "local"
+    now = time.monotonic()
+    if len(explanation_limits) > 10000:
+        for old_ip in list(explanation_limits):
+            if not explanation_limits[old_ip] or now - explanation_limits[old_ip][-1] > 3600:
+                del explanation_limits[old_ip]
+    bucket = explanation_limits[ip]
+    while bucket and now - bucket[0] > 3600:
+        bucket.popleft()
+    if len(bucket) >= 20:
+        raise HTTPException(429, "本小時景點介紹請求已達上限，請稍後再試。")
+    bucket.append(now)
+    return await explain_place(place)
 
 @app.post("/api/stations/{station}/complete")
 def complete(station: int, request: Request):

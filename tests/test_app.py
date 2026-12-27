@@ -12,7 +12,7 @@ os.environ["APP_ENV"] = "test"
 os.environ["TEACHER_PASSWORD"] = "test-teacher-only"
 os.environ["SESSION_SECRET"] = "isolated-test-session-secret-over-32-chars"
 os.environ.pop("GOHAKKA_TOKEN", None)
-for env_key in ["GOHAKKA_TRANSLATE_TOKEN", "GOHAKKA_TTS_TOKEN", "GOHAKKA_ASR_TOKEN"]:
+for env_key in ["GOHAKKA_TRANSLATE_TOKEN", "GOHAKKA_TTS_TOKEN", "GOHAKKA_ASR_TOKEN", "GEMINI_API_KEY"]:
     os.environ.pop(env_key, None)
 
 import pytest
@@ -26,6 +26,7 @@ def clean_state():
     Base.metadata.drop_all(engine)
     Base.metadata.create_all(engine)
     main.limits.clear()
+    main.explanation_limits.clear()
     services.cache.clear()
     yield
 
@@ -47,7 +48,7 @@ def test_home_bootstrap_and_disabled_hakkagpt(client):
     assert client.get("/").status_code == 200
     r = client.get("/api/bootstrap")
     assert len(r.json()["stations"]) == 9
-    assert r.json()["services"] == {"gohakka": False, "hakkagpt": False, "tourism": True}
+    assert r.json()["services"] == {"gohakka": False, "hakkagpt": False, "tourism": True, "gemini": False}
     assert "httponly" in r.headers["set-cookie"].lower()
     assert client.get("/healthz").json() == {"status": "ok"}
 
